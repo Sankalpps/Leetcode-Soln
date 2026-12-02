@@ -27,6 +27,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -54,6 +55,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
