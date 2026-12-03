@@ -20,6 +20,7 @@
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,6 +58,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -73,4 +75,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
 <!---LeetCode Topics End-->
