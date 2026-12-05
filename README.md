@@ -20,6 +20,7 @@
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Counting
@@ -54,6 +55,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3360-stone-removal-game/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -81,4 +83,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
