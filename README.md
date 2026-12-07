@@ -33,6 +33,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
+| [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -87,4 +88,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
 <!---LeetCode Topics End-->
