@@ -36,6 +36,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
@@ -45,6 +46,7 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -100,4 +102,16 @@
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+## Quickselect
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 <!---LeetCode Topics End-->
