@@ -12,6 +12,7 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3146-permutation-difference-between-two-strings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 ## String
@@ -38,6 +39,7 @@
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -62,6 +64,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3360-stone-removal-game](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3360-stone-removal-game/) | Easy |
