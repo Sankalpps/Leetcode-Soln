@@ -21,6 +21,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
