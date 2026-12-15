@@ -40,6 +40,7 @@
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
@@ -105,6 +106,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
