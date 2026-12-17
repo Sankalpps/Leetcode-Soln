@@ -4,6 +4,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2544-alternating-digit-sum/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3360-stone-removal-game](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3360-stone-removal-game/) | Easy |
@@ -21,6 +22,7 @@
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
+| [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -68,6 +70,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
