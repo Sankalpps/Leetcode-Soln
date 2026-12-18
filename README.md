@@ -22,6 +22,7 @@
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
+| [0392-is-subsequence](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0392-is-subsequence/) | Easy |
 | [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -83,6 +84,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0392-is-subsequence](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0392-is-subsequence/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## String Matching
@@ -147,4 +149,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0392-is-subsequence](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0392-is-subsequence/) | Easy |
 <!---LeetCode Topics End-->
