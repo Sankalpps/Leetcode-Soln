@@ -26,6 +26,7 @@
 | [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -46,6 +47,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
@@ -85,6 +87,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0392-is-subsequence/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## String Matching
