@@ -17,6 +17,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3146-permutation-difference-between-two-strings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,6 +30,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
@@ -37,6 +39,7 @@
 | ------- | ------- |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,6 +63,7 @@
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +156,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
