@@ -46,6 +46,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0037-sudoku-solver](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0037-sudoku-solver/) | Hard |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
+| [0053-maximum-subarray](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0053-maximum-subarray/) | Medium |
 | [0164-maximum-gap](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0164-maximum-gap/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0724-find-pivot-index](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0724-find-pivot-index/) | Easy |
@@ -127,6 +128,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0053-maximum-subarray/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -160,5 +162,6 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0053-maximum-subarray/) | Medium |
 | [0392-is-subsequence](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0392-is-subsequence/) | Easy |
 <!---LeetCode Topics End-->
