@@ -4,6 +4,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2544-alternating-digit-sum/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -164,4 +165,8 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0053-maximum-subarray/) | Medium |
 | [0392-is-subsequence](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0392-is-subsequence/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
