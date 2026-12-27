@@ -10,6 +10,7 @@
 | [2544-alternating-digit-sum](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2544-alternating-digit-sum/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3360-stone-removal-game](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3360-stone-removal-game/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -36,6 +37,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3894-traffic-signal-color/) | Easy |
 | [4030-check-ascii-palindromic](https://github.com/Sankalpps/Leetcode-Soln/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -92,6 +94,7 @@
 | [3360-stone-removal-game](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
