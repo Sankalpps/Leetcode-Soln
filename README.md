@@ -7,6 +7,7 @@
 | [0319-bulb-switcher](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0319-bulb-switcher/) | Medium |
 | [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [2169-count-operations-to-obtain-zero](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2544-alternating-digit-sum/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3360-stone-removal-game](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3360-stone-removal-game/) | Easy |
@@ -88,6 +89,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0412-fizz-buzz/) | Easy |
+| [2169-count-operations-to-obtain-zero](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2169-count-operations-to-obtain-zero/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2960-count-tested-devices-after-test-operations](https://github.com/Sankalpps/Leetcode-Soln/tree/main/2960-count-tested-devices-after-test-operations/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Sankalpps/Leetcode-Soln/tree/main/3028-ant-on-the-boundary/) | Easy |
