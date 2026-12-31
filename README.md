@@ -15,6 +15,7 @@
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0001-two-sum/) | Easy |
 | [0037-sudoku-solver](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0037-sudoku-solver/) | Hard |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
@@ -52,6 +53,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0001-two-sum/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0037-sudoku-solver](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0037-sudoku-solver/) | Hard |
 | [0049-group-anagrams](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0049-group-anagrams/) | Medium |
