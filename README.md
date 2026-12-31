@@ -194,4 +194,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Sankalpps/Leetcode-Soln/tree/main/0672-bulb-switcher-ii/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Sankalpps/Leetcode-Soln/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
